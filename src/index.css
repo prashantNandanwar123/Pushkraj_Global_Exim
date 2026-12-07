@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { font-family: 'DM Sans', sans-serif; color: #263445; background: #fff; font-synthesis: none; text-rendering: optimizeLegibility; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; }
+button, input, textarea, select { font: inherit; }
+::selection { background: #e6ce9d; color: #10243a; }
+
+@layer components {
+  .container-shell { @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10; }
+  .section-pad { @apply py-20 sm:py-24; }
+  .btn-primary { @apply inline-flex items-center gap-2 rounded-xl bg-navy-900 px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-navy-900/10 transition hover:-translate-y-0.5 hover:bg-navy-800; }
+  .btn-gold { @apply inline-flex items-center justify-center gap-2 rounded-xl bg-gold-500 px-6 py-3.5 text-sm font-extrabold text-navy-950 shadow-lg shadow-gold-500/20 transition hover:-translate-y-0.5 hover:bg-gold-400; }
+  .btn-outline-light { @apply inline-flex items-center justify-center gap-2 rounded-xl border border-white/35 bg-white/5 px-6 py-3.5 text-sm font-bold text-white transition hover:bg-white/15; }
+  .page-hero { @apply relative isolate overflow-hidden bg-navy-950 py-24 sm:py-32; background-image: linear-gradient(90deg, rgba(10,25,40,.98), rgba(16,36,58,.86)), url('https://images.unsplash.com/photo-1494412519320-aa613dfb7738?auto=format&fit=crop&w=2000&q=80'); background-size: cover; background-position: center; }
+  .page-title { @apply mt-4 max-w-4xl font-display text-4xl font-extrabold leading-tight tracking-tight text-white sm:text-6xl; }
+  .eyebrow { @apply text-xs font-bold uppercase tracking-[0.22em] text-gold-300; }
+  .form-label { @apply mb-2 block text-sm font-bold text-navy-900; }
+  .form-input { @apply w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-800 outline-none transition placeholder:text-slate-400 focus:border-gold-500 focus:ring-4 focus:ring-gold-500/10; }
+}
